@@ -1,0 +1,56 @@
+[
+  {
+    "question": "To'rt sonning yig'indisi 30 va ularning o'rtacha kvadrati 226. Birinchi son 2 bo'lsa, qolgan uchta sonning qiymatlari nima?",
+    "answer": "Misol hal qilish biroz matematik hisobni talab qiladi. Biror yechim: sonlar 2, 4, 8, 16 emas — bu mavzuni amalda ishlash kerak. (Javobni mashq qilish uchun echimni qog'ozga yozing.)",
+    "difficulty": "qiyin",
+    "tags": ["matematik", "algebra"]
+  },
+  {
+    "question": "Zino bo'ylab ketayotgan olomon — har bir inson orqasidagi 2 kishiga qaraganda 1 qadam tez yuradi. Agar 10 kishi safda bo'lsa, umumiy qadamlar soni qanday taqsimlanadi?",
+    "answer": "Bu mantiqiy topshiriq; yechim uchun har bir pozitsiya va tezlikni hisoblang. Praktik javobni topish uchun tizimli model kerak.",
+    "difficulty": "qiyin",
+    "tags": ["mantiq", "puzzle"]
+  },
+  {
+    "question": "Fermatning kichik teoremasi nima va uni modul 101 uchun 2^100 ni qanday soddalashtirish mumkin?",
+    "answer": "Fermatga ko'ra, agar p tub son bo'lsa a^(p-1) ≡ 1 (mod p) agar a p ga bo'nmasa. Shunday qilib, 2^100 ≡ 1 (mod 101).",
+    "difficulty": "qiyin",
+    "tags": ["sonlar nazariyasi"]
+  },
+  {
+    "question": "Bir xonada ikkita lampochka va ikkita kalit bor. Kalitlar bir xil xonaga emas; foydalanib qaysi kalit qaysi lampani yoqishini qanday aniqlaysiz (faqat bir marta xonaga kirish ruxsat etiladi)?",
+    "answer": "Birinchi kalitni yoqib bir oz kuting, so'ng uni o'chirib ikkinchi kalitni yoqing va xonaga kiring. Yoniq lampochka ikkinchi kalit, iliq lekin o'chirilgan — birinchi kalit, sovuq — hech qaysi.",
+    "difficulty": "o'rta-qiyin",
+    "tags": ["mantiq", "eksperiment"]
+  },
+  {
+    "question": "Bir doiraning radiusi 1 bo'lsa, uning ichiga joylashgan eng katta kvadratning yuzasi qancha?",
+    "answer": "Doira ichidagi eng katta kvadrat uning diagonali diametrga teng. Diagonal = 2, shuning uchun tomon = 2/√2 = √2, yuzasi = (√2)^2 = 2.",
+    "difficulty": "o'rta",
+    "tags": ["geometriya"]
+  },
+  {
+    "question": "3 ta og'irlik to'plami — 2, 3 va 5 kg — bor. Ularni ikkita tarozida qanday qilib teng taqsimlash mumkin (har ikki tomonda ham teng umumiy mass)?",
+    "answer": "5 kg bo'yni bir tarafga, 2+3=5 kg boshqa tarafga qo'ying — tenglashadi.",
+    "difficulty": "o'rta",
+    "tags": ["mantiq"]
+  },
+  {
+    "question": "Agar p tub bo'lsa, (p-1)! mod p nima bo'ladi (Wilson teoremasi)?",
+    "answer": "Wilson teoremasiga ko'ra, (p-1)! ≡ -1 (mod p).",
+    "difficulty": "qiyin",
+    "tags": ["sonlar nazariyasi"]
+  },
+  {
+    "question": "To'q qator: 1, 11, 111, 1111, ... 9 ta 1 qaysi sondan bo'linadi?",
+    "answer": "111111111 = 3^2 × 37 × 333667 (murakkab). Bu kabi sonlar ko'pincha 3 ga bo'linadi.",
+    "difficulty": "qiyin",
+    "tags": ["sonlar", "faktorizatsiya"]
+  },
+  {
+    "question": "Ko'prikni qurish: 9 ta nuqta yordamida to'rtta chiziq bilan ularni kesmasdan birlashtirish mumkinmi? (Classic 'thinking outside the box')",
+    "answer": "Ha — chiziqlar chegaradan tashqariga chiqib, nuqtalarni qamrab olishi mumkin (outside-the-box yondashuv).",
+    "difficulty": "o'rta-qiyin",
+    "tags": ["puzzle", "kreativ"]
+  }
+]

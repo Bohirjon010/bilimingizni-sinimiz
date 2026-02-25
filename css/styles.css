@@ -1,0 +1,40 @@
+/* Basic layout */
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#ff6b6b;
+  --muted:#9aa4b2;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Segoe UI, Roboto, Arial, sans-serif;background:linear-gradient(180deg,#081226 0%, #0f1724 60%);color:#e6eef6}
+.site-header{padding:28px 20px;text-align:center}
+.site-header h1{margin:0;font-size:28px}
+.site-header .sub{margin:6px 0 0;color:var(--muted)}
+
+.stage{max-width:800px;margin:30px auto;padding:20px;text-align:center}
+.card{perspective:1200px;margin:0 auto;width:90%;max-width:700px}
+.card-inner{position:relative;transform-style:preserve-3d;transition:transform 700ms cubic-bezier(.2,.9,.3,1)}
+.card.flipped .card-inner{transform:rotateY(180deg)}
+.card-face{position:relative;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:28px;min-height:180px;backface-visibility:hidden;box-shadow:0 10px 30px rgba(2,6,23,0.6);display:flex;flex-direction:column;justify-content:center}
+.card-front{transform:rotateY(0deg)}
+.card-back{position:absolute;top:0;left:0;right:0;bottom:0;transform:rotateY(180deg)}
+.label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+.content{font-size:20px;margin-top:10px;line-height:1.4}
+
+.controls{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.controls button{background:transparent;border:1px solid rgba(255,255,255,0.08);color:inherit;padding:10px 14px;border-radius:8px;cursor:pointer;transition:all .18s}
+.controls button:hover{transform:translateY(-3px);box-shadow:0 6px 20px rgba(0,0,0,0.4)}
+
+.meta{margin-top:12px;color:var(--muted)}
+
+/* enter/exit animations */
+.card-enter{animation:cardIn .45s ease both}
+.card-exit{animation:cardOut .35s ease both}
+@keyframes cardIn{0%{opacity:0;transform:translateY(18px) scale(.98)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes cardOut{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-18px) scale(.99)}}
+
+/* subtle animated background */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 10% 10%, rgba(255,107,107,0.06), transparent 6%), radial-gradient(circle at 90% 80%, rgba(96,165,250,0.03), transparent 10%)}
+
+/* small responsive tweaks */
+@media (min-width:900px){.content{font-size:22px}}
