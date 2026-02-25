@@ -7,6 +7,11 @@ const cardInner = document.getElementById("cardInner");
 let questions = [];
 let idx = 0;
 
+// touch/swipe state
+let _touchStartX = 0;
+let _touchStartY = 0;
+let _touchStartTime = 0;
+
 function loadQuestions() {
   fetch("questions.json")
     .then((r) => {
@@ -78,6 +83,42 @@ window.addEventListener("keydown", (e) => {
     document.getElementById("show").click();
   }
 });
+
+// Click or tap the card to toggle the answer (friendly for mobile)
+card.addEventListener('click', (ev)=>{
+  // Ignore clicks coming from the control buttons
+  if(ev.target.closest('.controls')) return;
+  card.classList.toggle('flipped');
+});
+
+// Touch handlers for swipe (next/prev) and tap (toggle)
+card.addEventListener('touchstart', (e)=>{
+  const t = e.touches[0];
+  _touchStartX = t.clientX;
+  _touchStartY = t.clientY;
+  _touchStartTime = Date.now();
+}, {passive:true});
+
+card.addEventListener('touchend', (e)=>{
+  const t = e.changedTouches[0];
+  const dx = t.clientX - _touchStartX;
+  const dy = t.clientY - _touchStartY;
+  const dt = Date.now() - _touchStartTime;
+  const absX = Math.abs(dx), absY = Math.abs(dy);
+
+  // horizontal swipe
+  if(absX > 50 && absX > absY){
+    if(dx < 0) document.getElementById('next').click();
+    else document.getElementById('prev').click();
+    return;
+  }
+
+  // quick tap -> toggle
+  if(dt < 300 && absX < 10 && absY < 10){
+    card.classList.toggle('flipped');
+  }
+
+}, {passive:true});
 
 // load on start
 loadQuestions();
